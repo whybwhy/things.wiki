@@ -19,7 +19,7 @@ git
     $git init
     $git add .
     $git commit -m 'message'
-    $git remote add origin https://github.com/whybwhy/git.git
+    $git remote add origin https://github.com/whybwhy/things.git
     $git push -u origin master
 
 tinycolor
