@@ -17,3 +17,7 @@ bower init
 git 
 
     $git init
+    $git add .
+    $git commit -m 'message'
+    $git remote add origin https://github.com/whybwhy/git.git
+    $git push -u origin master
