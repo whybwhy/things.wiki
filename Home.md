@@ -23,4 +23,5 @@ git
     $git push -u origin master
 
 tinycolor
+
     $bower install tinycolor
