@@ -1,6 +1,7 @@
 project setting
 
 bower init
+    
     $bower init
     
     // bower.json
