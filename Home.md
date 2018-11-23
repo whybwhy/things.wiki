@@ -13,3 +13,7 @@ bower init
     }
 
     $bower-installer
+
+git 
+
+    $git init
