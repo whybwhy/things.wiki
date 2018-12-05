@@ -34,3 +34,5 @@ webstrom .ignore plugin
 
 How to manage projects under Version Control Systems
     [jetbrains policy](https://intellij-support.jetbrains.com/hc/en-us/articles/206544839)
+
+[ES6 호환성 테이블(ECMAScript 6 compatibility table)](http://kangax.github.io/compat-table/es6/)
