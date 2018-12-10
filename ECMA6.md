@@ -3,7 +3,7 @@
 * 재할당이 필요한 변수에는 let을 사용한다.
 * 변경이 발생하지 않는(재할당이 필요 없는) 원시 타입과 객체 타입에는 const를 사용한다.
 ## this 
-*[여기가 정리 짱!](https://www.zerocho.com/category/JavaScript/post/5b0645cc7e3e36001bf676eb)
+* [여기가 정리 짱!](https://www.zerocho.com/category/JavaScript/post/5b0645cc7e3e36001bf676eb)
 ## bind, apply, call 차이
 * [여기가 정리 짱!](http://ibrahimovic.tistory.com/29)
 
