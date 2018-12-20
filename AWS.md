@@ -23,6 +23,9 @@
     - 인스턴스의 private ip와 local web server 로그에 나온 ip가 동일한지 확인 후
     - 인스턴스의 public ip로 접속!
 
+- 고정아이피 등록 
+- forklift 로 sftp접속 (22port)
+- 인스턴스 설정이 바뀔때마다 인스턴스 중지 - 시작 작업 진행 (재부팅 ㄴㄴ), 터미널도 재시작
 
 
  
