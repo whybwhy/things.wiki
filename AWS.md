@@ -12,12 +12,20 @@
       - chmod 600 디렉토리경로/키파일이름.pem
       - ssh -i 디렉토리경로/키파일이름.pem 인스턴스사용자이름@퍼블릭ip // 난 여기서 실수 한게 아마존 계정을 넣었다... 
      - 접속 가능! 
-
  - local web server 구축
+    - 인스턴스에 local web server 다운로드 받기 위해
+      - [yum 설정과 npm 설치](http://mainia.tistory.com/5637)
+      - [nodejs, npm 업데이트](https://velopert.com/1351)
+      - [local web server 설치](https://github.com/lwsjs/local-web-server) // 설치만 할 것
+ - aws 방화벽 
+    - 인스턴스 관리 (위치 잘찾아야...)에서 네트워킹 탭에서 방화벽 추가 (ws에 설정된 포트)
+    - 인스턴스 재시작, ssh 도 새로 시작 한후 local web server 서비스 시작
+    - 인스턴스의 private ip와 local web server 로그에 나온 ip가 동일한지 확인 후
+    - 인스턴스의 public ip로 접속!
 
 
-http://mainia.tistory.com/5637
-https://velopert.com/1351 nodejs 와 npm 업데이트 
+
+ 
    
 
  
