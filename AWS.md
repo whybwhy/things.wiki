@@ -26,6 +26,10 @@
 - 고정아이피 등록 
 - forklift 로 sftp접속 (22port)
 - 인스턴스 설정이 바뀔때마다 인스턴스 중지 - 시작 작업 진행 (재부팅 ㄴㄴ), 터미널도 재시작
+- mac terminal 에서 아래와 같은 메세지 발생과 함께 ws 셧다운
+  packet_write_wait: Connection to 13.209.116.161 port 22: Broken pipe
+  구글 검색 후 조치했으나 결과는 추후 확인
+  https://coderwall.com/p/8ag5aq/ssh-broken-pipe-fix-mac-os-x
 
 
  
